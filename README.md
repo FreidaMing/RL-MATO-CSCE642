@@ -42,4 +42,49 @@ python run_multiseed.py --jobs 2 --seeds 1 2 3 4 5 --episodes 100 --iterations 3
 
 Exact Python/package versions from the original Colab session were not recorded. Numerical and timing differences are possible across environments. The original research solver requires the team's appropriate bibliographic attribution before final submission. Review and disclose AI-assisted scripting per course policy.
 
+### To reproduce all PPO and A2C experiments (two penalty settings and five seeds per configuration), execute:
+
+```bash run_all_ppo_a2c_.sh```
+
+This runs all 20 configurations and saves each run's results in its corresponding output directory.
+
+### Run one algorithm PPO/A2C
+#### Command-line Arguments
+
+The following arguments can be used when running `ppo_a2c_run.py`:
+
+| Argument | Default | Description |
+|---|---:|---|
+| `--algo` | `ppo` | RL algorithm: `ppo` or `a2c`. |
+| `--volume-penalty` | `2.0` | Volume penalty weight: `2` or `10`. |
+| `--seed` | `1` | Random seed for reproducibility (Python, NumPy, and PyTorch). |
+| `--out` | `results_<algo>` | Output directory for experiment results. |
+| `--episodes` | `100` | Number of training episodes. |
+| `--iterations` | `300` | Number of optimization updates per episode. |
+| `--block` | `5` | Number of solver updates per selected action. |
+| `--els` | `2.0` | Element length scale parameter. |
+| `--samples` | `4` | Quadrature sampling parameter. |
+| `--lr` | `3e-4` | Adam optimizer learning rate. |
+| `--gamma` | `0.99` | Discount factor for future rewards. |
+| `--gae-lambda` | `0.95` | GAE parameter for advantage estimation. |
+| `--clip-eps` | `0.2` | PPO clipping parameter. |
+| `--ppo-epochs` | `4` | Number of PPO optimization epochs per episode. |
+| `--minibatch-size` | `8` | Minibatch size for PPO updates. |
+| `--value-coef` | `0.5` | Weight of the critic's value loss. |
+| `--entropy-coef` | `0.01` | Entropy regularization coefficient for exploration. |
+| `--max-grad-norm` | `0.5` | Maximum gradient norm for gradient clipping. |
+
+**Example:**
+
+```bash
+python run_actor_critic.py \
+    --algo a2c \
+    --volume-penalty 10 \
+    --seed 3 \
+    --episodes 100 \
+    --iterations 300 \
+    --out results/a2c_lambda10_seed3
+```
+
+Arguments not specified use their default values.
 
