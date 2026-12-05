@@ -41,3 +41,5 @@ python run_multiseed.py --jobs 2 --seeds 1 2 3 4 5 --episodes 100 --iterations 3
 ```
 
 Exact Python/package versions from the original Colab session were not recorded. Numerical and timing differences are possible across environments. The original research solver requires the team's appropriate bibliographic attribution before final submission. Review and disclose AI-assisted scripting per course policy.
+
+
