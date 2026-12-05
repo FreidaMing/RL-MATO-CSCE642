@@ -1,0 +1,11 @@
+version,seed,conservative,normal,aggressive
+V2_style,seed_1,205,80,15
+V2_style,seed_2,80,180,40
+V2_style,seed_3,105,95,100
+V2_style,seed_4,125,150,25
+V2_style,seed_5,175,90,35
+V3_style,seed_1,195,45,60
+V3_style,seed_2,175,5,120
+V3_style,seed_3,195,60,45
+V3_style,seed_4,245,30,25
+V3_style,seed_5,260,10,30

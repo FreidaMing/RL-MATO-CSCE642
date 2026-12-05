@@ -1,0 +1,2 @@
+contrast,method,final_energy,final_volume_error,first_convergence_iteration,seconds
+1.0,DQN,63907.292689878246,0.014619333871264649,229,27.764451478999035
